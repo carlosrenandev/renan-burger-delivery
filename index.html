@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="titulo">Renan Burguer — Sabor que decola desde 1958</title>
+  <meta name="description"
+    content="Renan Burguer: hambúrgueres artesanais estilo diner americano. 100% carne bovina, pão brioche e batata na hora. Desde 1958." />
+  <meta property="og:title" content="Renan Burguer — Sabor que decola desde 1958" />
+  <meta property="og:description" content="Hambúrgueres artesanais estilo diner americano. Desde 1958." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1200&q=80" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bungee&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cherry: "#C8102E",
+            mustard: "#FFC72C",
+            cream: "#FFF8E7",
+            charcoal: "#1A1A1A",
+            chrome: "#E5E5E5",
+          },
+          fontFamily: {
+            display: ['"Alfa Slab One"', "serif"],
+            bungee: ["Bungee", "cursive"],
+            sans: ["Inter", "system-ui", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    .sem-seta::-webkit-outer-spin-button,
+    .sem-seta::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+
+    /* Firefox */
+    .sem-seta {
+      appearance: textfield;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      background: #fff8e7;
+      color: #1a1a1a;
+    }
+
+    .stripes {
+      background-image: repeating-linear-gradient(45deg,
+          #c8102e 0 20px,
+          #fff8e7 20px 40px,
+          #ffc72c 40px 60px,
+          #fff8e7 60px 80px);
+    }
+
+    .dots {
+      background-image: radial-gradient(#c8102e 1.5px, transparent 1.5px);
+      background-size: 18px 18px;
+    }
+
+    .text-stroke {
+      -webkit-text-stroke: 2px #1a1a1a;
+      color: #ffc72c;
+    }
+
+    .badge-seal {
+      clip-path: polygon(50% 0%,
+          61% 12%,
+          76% 8%,
+          81% 23%,
+          96% 26%,
+          92% 41%,
+          100% 50%,
+          92% 59%,
+          96% 74%,
+          81% 77%,
+          76% 92%,
+          61% 88%,
+          50% 100%,
+          39% 88%,
+          24% 92%,
+          19% 77%,
+          4% 74%,
+          8% 59%,
+          0% 50%,
+          8% 41%,
+          4% 26%,
+          19% 23%,
+          24% 8%,
+          39% 12%);
+    }
+
+    .card-shadow {
+      box-shadow: 6px 6px 0 #1a1a1a;
+    }
+
+    .card-shadow-red {
+      box-shadow: 6px 6px 0 #c8102e;
+    }
+
+    .btn-retro {
+      box-shadow: 4px 4px 0 #1a1a1a;
+      transition: all 0.15s ease;
+    }
+
+    .btn-retro:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 #1a1a1a;
+    }
+
+    .btn-retro:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0 #1a1a1a;
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.05);
+      }
+
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    @keyframes slideOut {
+      from {
+        opacity: 1;
+        transform: translateX(0);
+      }
+
+      to {
+        opacity: 0;
+        transform: translateX(100%);
+      }
+    }
+
+    @keyframes slideIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .item-entrada {
+      animation: slideIn 0.3s ease;
+    }
+  </style>
+</head>
+
+<body class="antialiased">
+  <!-- Top stripe -->
+  <div class="stripes h-3"></div>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-cream border-b-4 border-charcoal">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2">
+        <div class="w-10 h-10 rounded-full bg-cherry border-4 border-charcoal flex items-center justify-center">
+          <span class="font-bungee text-mustard text-lg">R</span>
+        </div>
+        <span class="font-bungee text-xl sm:text-2xl text-charcoal tracking-tight">RENAN <span
+            class="text-cherry">BURGER</span></span>
+      </a>
+      <ul class="hidden md:flex items-center gap-8 font-bold uppercase text-sm">
+        <li>
+          <a href="#cardapio" class="hover:text-cherry transition">Cardápio</a>
+        </li>
+        <li>
+          <a href="#sobre" class="hover:text-cherry transition">Sobre</a>
+        </li>
+        <li>
+          <a href="#contato" class="hover:text-cherry transition">Contato</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="relative overflow-hidden bg-cream">
+    <div class="absolute inset-0 dots opacity-30"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 py-12 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <span class="inline-block bg-charcoal text-mustard font-bungee px-4 py-1 mb-6 -rotate-2">DESDE 1958</span>
+        <h1 class="font-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl leading-none text-charcoal">
+          SABOR<br />
+          <span class="text-cherry">QUE DECOLA</span><br />
+          <span class="text-stroke">NO CÉU!</span>
+        </h1>
+        <p class="mt-6 text-lg text-charcoal/80 max-w-md bg-black text-white p-2 rounded font-medium">
+          Hambúrgueres artesanais com pão brioche fresquinho, carne 100%
+          bovina e aquele toque retrô de diner americano. Bem-vindo ao Renan
+          Burger.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="#cardapio"
+            class="btn-retro bg-mustard text-charcoal font-bungee px-6 py-3 border-4 border-charcoal uppercase">Ver
+            Cardápio</a>
+          <a href="#contato"
+            class="btn-retro bg-cream text-charcoal font-bungee px-6 py-3 border-4 border-charcoal uppercase">Visite-nos</a>
+        </div>
+        <div class="mt-8 flex items-center gap-3 text-sm">
+          <div class="flex text-mustard text-xl">★★★★★</div>
+          <span class="font-semibold">4.9 / 5 — mais de 2.300 avaliações</span>
+        </div>
+      </div>
+
+      <div class="relative">
+        <div
+          class="absolute -top-4 -right-4 w-32 h-32 bg-mustard badge-seal flex items-center justify-center rotate-12 z-10 border-charcoal">
+          <div class="text-center font-bungee text-charcoal leading-tight">
+            <div class="text-xs">DESDE</div>
+            <div class="text-3xl">1958</div>
+          </div>
+        </div>
+        <div class="aspect-square rounded-full overflow-hidden border-8 border-charcoal card-shadow-red bg-cherry">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900&q=80"
+            alt="Hambúrguer artesanal Rocket Burger" class="w-full h-full object-cover" />
+        </div>
+      </div>
+    </div>
+    <div class="stripes h-3"></div>
+  </section>
+
+  <!-- Highlights bar -->
+  <section class="bg-charcoal text-cream py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 grid md:grid-cols-3 gap-8 text-center">
+      <div>
+        <div class="text-5xl mb-2">🥩</div>
+        <h3 class="font-bungee text-mustard text-lg">100% Carne Bovina</h3>
+        <p class="text-sm text-cream/70 mt-1">
+          Blend exclusivo, moído na hora.
+        </p>
+      </div>
+      <div>
+        <div class="text-5xl mb-2">🍞</div>
+        <h3 class="font-bungee text-mustard text-lg">
+          Pão Brioche Artesanal
+        </h3>
+        <p class="text-sm text-cream/70 mt-1">
+          Receita da casa, assado todo dia.
+        </p>
+      </div>
+      <div>
+        <div class="text-5xl mb-2">🍟</div>
+        <h3 class="font-bungee text-mustard text-lg">Batata Frita na Hora</h3>
+        <p class="text-sm text-cream/70 mt-1">
+          Crocante por fora, macia por dentro.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cardápio -->
+  <section id="cardapio" class="py-16 md:py-24 bg-cream relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-12">
+        <span class="inline-block bg-cherry text-cream font-bungee px-4 py-1 mb-4 -rotate-1">O CARDÁPIO</span>
+        <h2 class="font-display text-4xl sm:text-5xl md:text-6xl text-charcoal">
+          Escolha o seu <span class="text-cherry">foguete</span>
+        </h2>
+        <p class="text-charcoal/70 mt-4 max-w-xl mx-auto">
+          Seis clássicos imperdíveis. Todos servem com batata rústica e molho
+          da casa.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Card 1 -->
+        <article class="bg-cream border-4 border-charcoal card-shadow overflow-hidden">
+          <div class="aspect-[4/3] overflow-hidden border-b-4 border-charcoal bg-chrome">
+            <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=600&q=80" alt="Classic Burger"
+              class="w-full h-full object-cover duration-300 hover:scale-105" />
+          </div>
+          <div class="p-5">
+            <div class="flex items-baseline justify-between gap-2">
+              <h3 class="font-bungee text-xl">Duplo Bacon</h3>
+              <span class="font-display text-2xl text-cherry">R$ 28</span>
+            </div>
+            <p class="text-sm text-charcoal/70 mt-2">
+              Carne 160g, queijo cheddar, alface, tomate e molho especial e
+              muito bacon.
+            </p>
+            <button class="botao-comprar w-full mt-5 bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded"
+              data-name="Hamburguer - Duplo Bacon" data-price="28.00">
+              Comprar
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="bg-cream border-4 border-charcoal card-shadow overflow-hidden">
+          <div class="aspect-[4/3] overflow-hidden border-b-4 border-charcoal bg-chrome">
+            <img src="https://images.unsplash.com/photo-1550317138-10000687a72b?w=600&q=80" alt="Cheese Rocket"
+              class="w-full h-full object-cover duration-300 hover:scale-105" />
+          </div>
+          <div class="p-5">
+            <div class="flex items-baseline justify-between gap-2">
+              <h3 class="font-bungee text-xl">X-TUDO</h3>
+              <span class="font-display text-2xl text-cherry">R$ 34</span>
+            </div>
+            <p class="text-sm text-charcoal/70 mt-2">
+              Dose dupla de cheddar derretido, picles e cebola caramelizada.
+            </p>
+            <button class="botao-comprar w-full mt-5 bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded"
+              data-name="Hamburguer - X-Tudo" data-price="34.00">
+              Comprar
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="bg-cream border-4 border-charcoal card-shadow overflow-hidden">
+          <div class="aspect-[4/3] overflow-hidden border-b-4 border-charcoal bg-chrome">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=80" alt="Bacon Bomb"
+              class="w-full h-full object-cover duration-300 hover:scale-105" />
+          </div>
+          <div class="p-5">
+            <div class="flex items-baseline justify-between gap-2">
+              <h3 class="font-bungee text-xl">Pizza Frango</h3>
+              <span class="font-display text-2xl text-cherry">R$ 38</span>
+            </div>
+            <p class="text-sm text-charcoal/70 mt-2">
+              Bacon crocante triplo, cheddar e maionese defumada.
+            </p>
+            <button class="botao-comprar w-full mt-5 bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded"
+              data-name="Pizza de frango" data-price="38.00">
+              Comprar
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="bg-cream border-4 border-charcoal card-shadow overflow-hidden">
+          <div class="aspect-[4/3] overflow-hidden border-b-4 border-charcoal bg-chrome">
+            <img src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?w=600&q=80" alt="BBQ Astro"
+              class="w-full h-full object-cover duration-300 hover:scale-105" />
+          </div>
+          <div class="p-5">
+            <div class="flex items-baseline justify-between gap-2">
+              <h3 class="font-bungee text-xl">BBQ Astro</h3>
+              <span class="font-display text-2xl text-cherry">R$ 36</span>
+            </div>
+            <p class="text-sm text-charcoal/70 mt-2">
+              Molho barbecue defumado, onion rings e cheddar.
+            </p>
+            <button class="botao-comprar w-full mt-5 bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded"
+              data-name="Hamburguer - BBQ Astro" data-price="36.00">
+              Comprar
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="bg-cream border-4 border-charcoal card-shadow overflow-hidden">
+          <div class="aspect-[4/3] overflow-hidden border-b-4 border-charcoal bg-chrome">
+            <img src="https://images.unsplash.com/photo-1525059696034-4967a8e1dca2?w=600&q=80" alt="Veggie Moon"
+              class="w-full h-full object-cover duration-300 hover:scale-105" />
+          </div>
+          <div class="p-5">
+            <div class="flex items-baseline justify-between gap-2">
+              <h3 class="font-bungee text-xl">Vegano</h3>
+              <span class="font-display text-2xl text-cherry">R$ 32</span>
+            </div>
+            <p class="text-sm text-charcoal/70 mt-2">
+              Burger de grão-de-bico, queijo vegano e mix de folhas.
+            </p>
+            <button class="botao-comprar w-full mt-5 bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded"
+              data-name="Hamburguer - Vegano" data-price="32.00">
+              Comprar
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="bg-cream border-4 border-charcoal card-shadow overflow-hidden">
+          <div class="aspect-[4/3] overflow-hidden border-b-4 border-charcoal bg-chrome">
+            <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=600&q=80" alt="Double Trouble"
+              class="w-full h-full object-cover transition duration-300 hover:scale-105" />
+          </div>
+          <div class="p-5">
+            <div class="flex items-baseline justify-between gap-2">
+              <h3 class="font-bungee text-xl">Costela com queijo</h3>
+              <span class="font-display text-2xl text-cherry">R$ 42</span>
+            </div>
+            <p class="text-sm text-charcoal/70 mt-2">
+              Duas carnes, queijo duplo, bacon e molho secreto da casa.
+            </p>
+            <button class="botao-comprar w-full mt-5 bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded"
+              data-name="Hamburguer - Costela com queijo" data-price="42.00">
+              Comprar
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="py-16 md:py-24 bg-cherry text-cream relative overflow-hidden">
+    <div class="absolute inset-0 dots opacity-10"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div class="relative">
+        <div
+          class="absolute -top-4 -left-4 w-28 h-28 bg-mustard badge-seal flex items-center justify-center -rotate-12 z-10">
+          <div class="text-center font-bungee text-charcoal leading-tight text-xs">
+            ELEITO<br />MELHOR HAMBURGUER
+          </div>
+        </div>
+        <div class="border-8 border-cream card-shadow overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1571091655789-405eb7a3a3a8?w=900&q=80" alt="Diner Rocket Burger"
+            class="w-full h-full object-cover" />
+        </div>
+      </div>
+      <div>
+        <span class="inline-block bg-mustard text-charcoal font-bungee px-4 py-1 mb-4 rotate-1">NOSSA HISTÓRIA</span>
+        <h2 class="font-display text-4xl sm:text-5xl md:text-6xl leading-tight">
+          Três gerações<br />servindo
+          <span class="text-mustard">o melhor</span><br />burger da cidade.
+        </h2>
+        <p class="mt-6 text-cream/90 text-lg">
+          Tudo começou em 1958, quando o Vovô Joe abriu uma pequena lanchonete
+          na esquina, inspirado nos clássicos diners da Rota 66. Décadas
+          depois, mantemos a mesma receita, o mesmo carinho e o mesmo balcão
+          de fórmica vermelha.
+        </p>
+        <p class="mt-4 text-cream/80">
+          Cada hambúrguer é montado na hora, com ingredientes frescos e aquele
+          tempero secreto que só passa de pai para filho. Bem-vindo à família
+          Rocket.
+        </p>
+        <div class="mt-8 grid grid-cols-3 gap-4 text-center">
+          <div class="border-2 border-cream p-4">
+            <div class="font-display text-3xl text-mustard">66+</div>
+            <div class="text-xs uppercase mt-1">Anos de história</div>
+          </div>
+          <div class="border-2 border-cream p-4">
+            <div class="font-display text-3xl text-mustard">3</div>
+            <div class="text-xs uppercase mt-1">Gerações</div>
+          </div>
+          <div class="border-2 border-cream p-4">
+            <div class="font-display text-3xl text-mustard">1M+</div>
+            <div class="text-xs uppercase mt-1">Burgers servidos</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="py-16 md:py-24 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-12">
+        <span class="inline-block bg-charcoal text-mustard font-bungee px-4 py-1 mb-4 -rotate-1">FALE COM A GENTE</span>
+        <h2 class="font-display text-4xl sm:text-5xl md:text-6xl text-charcoal">
+          Apareça por <span class="text-cherry">aqui!</span>
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-10">
+        <!-- Info -->
+        <div class="space-y-6">
+          <div class="bg-mustard border-4 border-charcoal card-shadow p-6">
+            <h3 class="font-bungee text-xl mb-2">📍 Endereço</h3>
+            <p>Av. Rota 66, 1958<br />Centro — São Paulo, SP</p>
+          </div>
+          <div class="bg-cream border-4 border-charcoal card-shadow p-6">
+            <h3 class="font-bungee text-xl mb-2">🕒 Horário</h3>
+            <p>
+              Seg a Qui: 18h — 23h<br />Sex e Sáb: 18h — 01h<br />Dom: 18h —
+              23h
+            </p>
+          </div>
+          <div class="bg-cherry text-cream border-4 border-charcoal card-shadow p-6">
+            <h3 class="font-bungee text-mustard text-xl mb-2">📞 Contato</h3>
+            <p>(11) 4002-8958<br />contato@renanburger.com.br</p>
+          </div>
+          <div class="flex gap-3">
+            <a href="#"
+              class="btn-retro w-12 h-12 bg-charcoal text-mustard border-4 border-charcoal flex items-center justify-center font-bungee">IG</a>
+            <a href="#"
+              class="btn-retro w-12 h-12 bg-charcoal text-mustard border-4 border-charcoal flex items-center justify-center font-bungee">FB</a>
+            <a href="#"
+              class="btn-retro w-12 h-12 bg-charcoal text-mustard border-4 border-charcoal flex items-center justify-center font-bungee">TT</a>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <form class="bg-charcoal text-cream border-4 border-charcoal card-shadow-red p-6 md:p-8 space-y-4" onsubmit="
+              event.preventDefault();
+              alert('Mensagem enviada! 🚀');
+            ">
+          <h3 class="font-bungee text-2xl text-mustard">
+            Mande sua mensagem
+          </h3>
+          <div>
+            <label class="block text-sm font-bold mb-1 uppercase">Nome</label>
+            <input type="text" required
+              class="w-full px-4 py-3 bg-cream text-charcoal border-2 border-cream focus:outline-none focus:border-mustard"
+              placeholder="Seu nome" />
+          </div>
+          <div>
+            <label class="block text-sm font-bold mb-1 uppercase">Email</label>
+            <input type="email" required
+              class="w-full px-4 py-3 bg-cream text-charcoal border-2 border-cream focus:outline-none focus:border-mustard"
+              placeholder="voce@email.com" />
+          </div>
+          <div>
+            <label class="block text-sm font-bold mb-1 uppercase">Mensagem</label>
+            <textarea required rows="4"
+              class="w-full px-4 py-3 bg-cream text-charcoal border-2 border-cream focus:outline-none focus:border-mustard"
+              placeholder="Quer reservar uma mesa? Encomendar para um evento? Conta pra gente!"></textarea>
+          </div>
+          <button type="submit"
+            class="btn-retro w-full bg-mustard text-charcoal font-bungee text-lg py-3 border-4 border-cream uppercase">
+            Enviar 🚀
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-charcoal text-cream mb-[90px]">
+    <div class="stripes h-3"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 grid md:grid-cols-3 gap-8 items-start">
+      <div>
+        <div class="flex items-center gap-2">
+          <div class="w-10 h-10 rounded-full bg-cherry border-4 border-cream flex items-center justify-center">
+            <span class="font-bungee text-mustard text-lg">R</span>
+          </div>
+          <span class="font-bungee text-xl">RENAN<span class="text-cherry">BURGER</span></span>
+        </div>
+        <p class="mt-3 text-sm text-cream/70">Sabor que decola desde 1958.</p>
+      </div>
+      <div>
+        <h4 class="font-bungee text-mustard mb-2">Navegue</h4>
+        <ul class="space-y-1 text-sm">
+          <li><a href="#cardapio" class="hover:text-mustard">Cardápio</a></li>
+          <li><a href="#sobre" class="hover:text-mustard">Sobre</a></li>
+          <li><a href="#contato" class="hover:text-mustard">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bungee text-mustard mb-2">Visite</h4>
+        <p class="text-sm text-cream/70">
+          Av. Rota 66, 1958<br />Centro — São Paulo, SP
+        </p>
+      </div>
+    </div>
+    <div class="border-t border-cream/20 py-4 text-center text-xs text-cream/60">
+      © <span id="year"></span> Renan Burger. Todos os direitos reservados.
+      Feito por Renan.
+    </div>
+  </footer>
+
+  <div
+    class="fixed bottom-0 left-0 w-full bg-[#C8102E] border-t-4 border-black shadow-[0_-4px_0_#000] flex items-center justify-between z-50 p-5">
+    <div>
+      <p class="text-sm font-bold text-white">Itens no carrinho</p>
+
+      <p class="text-2xl font-extrabold text-white" id="item-carrinho"></p>
+    </div>
+
+    <button class="bg-black text-white font-bold px-5 py-3 rounded-lg hover:scale-105 transition" id="botao-carrinho">
+      Ver carrinho
+    </button>
+
+    <!--MODAL-->
+    <div class="bg-black/60 w-full h-full fixed top-0 left-0 z-[99] items-center justify-center hidden" id="cart-modal">
+      <div class="bg-white p-5 rounded-md min-w-[90%] md:min-w-[600px]">
+        <h2 class="text-center font-bold text-2xl mb-2">Meu carrinho</h2>
+
+        <p class="p-4 mb-4 text-sm text-white font-bold rounded-base bg-red-500 rounded hidden" id="error-message"></p>
+
+        <p class="font-bold mt-2 mb-3">
+          Total: <span id="cart-total">R$&nbsp;0,00</span>
+        </p>
+
+        <div id="carrinho-itens" class="max-h-[300px] overflow-y-auto pr-4"></div>
+
+        <p class="font-bold">Nome:</p>
+        <input type="text" class="w-full border-2 rounded outline-none p-1 mb-2" placeholder="Insira seu nome"
+          id="name-input" aria-label="Nome do cliente" required />
+        <p class="font-bold">Telefone:</p>
+        <input type="tel" class="w-full border-2 rounded outline-none p-1"
+          placeholder="Insira seu telefone (ex: 11999999999)" id="tel-input" aria-label="Telefone do cliente"
+          pattern="[0-9]{10,11}" required />
+
+        <div class="mt-4">
+          <input type="radio" id="opcao1" name="opcao" value="opcao1" checked />
+          <label for="opcao1" class="font-medium">Retirar na loja</label><br />
+          <input type="radio" id="opcao2" name="opcao" value="opcao2" />
+          <label for="opcao2" class="font-medium">Entregar no endereço</label><br />
+        </div>
+
+        <p class="font-bold mt-2">Forma de pagamento:</p>
+
+        <select name="pagamento" id="paymentMethod" class="w-full border-2 p-1 outline-none rounded"
+          aria-label="Forma de pagamento">
+          <option value="Pix">Pix</option>
+          <option value="Cartão">Cartão</option>
+          <option value="Dinheiro">Dinheiro</option>
+        </select>
+
+        <div class="mt-5 hidden" id="entregaBtn">
+          <button class="bg-[#C8102E] text-white p-2 rounded w-full">
+            Adicionar endereço de entrega
+          </button>
+        </div>
+
+        <div class="bg-black/60 w-full h-full fixed top-0 left-0 z-[99] items-center justify-center hidden"
+          id="modalMobile">
+          <div class="bg-white p-5 rounded-md min-w-[90%] md:min-w-[600px]">
+            <h2 class="text-center font-medium mb-4 text-lg">
+              Endereço de entrega
+            </h2>
+
+            <div class="grid grid-cols-1 gap-2">
+              <input type="text" inputmode="numeric" placeholder="Digite o seu CEP (ex: 12345678)"
+                class="border-2 p-1 rounded outline-none sem-seta" id="inputCep" aria-label="CEP para entrega"
+                maxlength="8" />
+              <input class="border-2 p-2 rounded outline-none" type="text" placeholder="Rua" id="inputRua"
+                aria-label="Rua do endereço" />
+              <input class="border-2 p-2 rounded outline-none" type="text" placeholder="Bairro" id="inputBairro"
+                aria-label="Bairro do endereço" />
+              <input class="border-2 p-2 rounded outline-none" type="text" placeholder="Cidade" id="inputCidade"
+                aria-label="Cidade do endereço" />
+              <input class="border-2 p-2 rounded outline-none" type="text" placeholder="Número" id="inputNumero"
+                aria-label="Número da casa" />
+            </div>
+            <div>
+              <button class="w-full bg-green-500 mt-4 p-2 text-white font-medium text-lg rounded" id="btnMobileEntrega">
+                CONFIRMAR
+              </button>
+              <button class="w-full bg-red-500 mt-4 p-2 text-white font-medium text-lg rounded"
+                id="FecharbtnMobileEntrega">
+                FECHAR
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between mt-5 w-full">
+          <button id="close-modal-btn" class="bg-red-500 text-white px-4 py-1 rounded">
+            Fechar
+          </button>
+          <button id="checkout-btn" class="bg-green-500 text-white px-4 py-1 rounded">
+            Finalizar pedido
+          </button>
+        </div>
+      </div>
+    </div>
+    <!--FIM MODAL-->
+  </div>
+  <script src="script.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>
