@@ -55,9 +55,3 @@ const WHATSAPP_NUMBER = "5511999999999";
 <img width="2560" height="1299" alt="Image" src="https://github.com/user-attachments/assets/d64100fa-627e-4dd5-b04f-b893d4378b9d" />
 <img width="1706" height="1197" alt="Image" src="https://github.com/user-attachments/assets/3eaddc01-1177-4b9e-a8bc-92af955ccc05" />
 <img width="2560" height="1296" alt="Image" src="https://github.com/user-attachments/assets/f28e2795-a263-450a-8f41-b74bfee84507" />
-
----
-
-## 📄 Licença
-
-Este projeto é apenas para fins de estudo e portfólio.
